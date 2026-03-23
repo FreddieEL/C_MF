@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para ti...</title>
+
+<style>
+body{
+margin:0;
+background:radial-gradient(circle at center,#0a0a0f,#050508);
+font-family:'Segoe UI',sans-serif;
+color:#ffffff;
+overflow:hidden;
+}
+
+.wrapper{
+display:flex;
+height:100vh;
+}
+
+.left{
+width:50%;
+padding:60px;
+overflow-y:auto;
+background:rgba(0,0,0,0.65);
+backdrop-filter:blur(10px);
+box-shadow:inset -10px 0 40px rgba(0,0,0,0.8);
+}
+
+#text{
+white-space:pre-line;
+line-height:2;
+font-size:18px;
+letter-spacing:0.5px;
+text-shadow:0 0 10px rgba(255,255,255,0.2);
+border-right:2px solid #ff4d6d;
+padding-right:5px;
+animation:blink 1s infinite;
+}
+
+.titulo{
+color:#ff6f91;
+font-size:24px;
+font-weight:bold;
+text-shadow:0 0 15px rgba(255,100,150,0.9);
+}
+
+.cumple{
+color:#ffd166;
+font-size:26px;
+font-weight:bold;
+text-shadow:0 0 20px rgba(255,209,102,0.9);
+}
+
+.final{
+color:#ff6f91;
+font-size:20px;
+text-shadow:0 0 10px rgba(255,100,150,0.8);
+}
+
+.video-btn{
+display:none;
+margin-top:40px;
+padding:14px 24px;
+background:linear-gradient(45deg,#ff4d6d,#ff1f4b);
+border-radius:14px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:0.3s;
+}
+
+.video-btn:hover{
+transform:scale(1.1);
+}
+
+.right{
+width:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+svg{
+width:360px;
+filter:drop-shadow(0 0 35px rgba(255,120,160,0.5));
+}
+
+@keyframes blink{
+50%{border-color:transparent;}
+}
+
+#tallo{stroke-dasharray:400;stroke-dashoffset:400;}
+
+@keyframes crecer{to{stroke-dashoffset:0;}}
+
+.hoja{opacity:0;transform:scale(0.5) rotate(-20deg);}
+
+@keyframes hojaAnim{to{opacity:1;transform:scale(1) rotate(0deg);}}
+
+.petalo{transform:scale(0);}
+
+@keyframes abrir{to{transform:scale(1);}}
+
+#flor{transform:translate(100px,130px) scale(0);}
+
+@keyframes aparecerFlor{to{transform:translate(100px,130px) scale(1);}}
+
+@keyframes respirar{
+0%{transform:translate(100px,130px) scale(1);}
+50%{transform:translate(100px,130px) scale(1.08);}
+100%{transform:translate(100px,130px) scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+<div class="left">
+<div id="text"></div>
+
+<a id="videoBtn" class="video-btn" href="https://youtu.be/Whgqp-ZuKlI?si=FM2l3jd-PsBUlVAq" target="_blank">
+Escuchar canción 🎵
+</a>
+</div>
+
+<div class="right">
+<svg viewBox="0 0 200 300">
+<path id="tallo" d="M100 300 C80 230 120 200 100 150" stroke="#00ff99" stroke-width="4" fill="none"/>
+<ellipse class="hoja" id="h1" cx="75" cy="230" rx="14" ry="28" fill="#00cc88"/>
+<ellipse class="hoja" id="h2" cx="125" cy="200" rx="14" ry="28" fill="#00cc88"/>
+
+<g id="flor">
+<circle class="petalo" cx="0" cy="-30" r="15" fill="#ff6f91"/>
+<circle class="petalo" cx="22" cy="-15" r="15" fill="#ff6f91"/>
+<circle class="petalo" cx="22" cy="15" r="15" fill="#ff6f91"/>
+<circle class="petalo" cx="0" cy="30" r="15" fill="#ff6f91"/>
+<circle class="petalo" cx="-22" cy="15" r="15" fill="#ff6f91"/>
+<circle class="petalo" cx="-22" cy="-15" r="15" fill="#ff6f91"/>
+<circle cx="0" cy="0" r="12" fill="#ffd166"/>
+</g>
+</svg>
+</div>
+
+</div>
+
+<script>
+const carta = `Para la poser, loquita y mi enemiga
+y el enemiga ya se anda quitando, despues de tremenda desilucionada de arturo creo que ya no te dare mas pelea por el, que haga lo que quiera…. Peeerooooo bueno dejemos esos temas aun lado. 
+Que paso? se desesperó por no encontrar la contraseña después de varios intentos?  y que hasta ahora logró acceder. jajaja ¿Fue difícil?
+Bueno… en fin…	
+¿Qué haces? ¿Todo bien? ¿Cómo va tu día? ¿Tranquilo… loco… raro?                                                Quisa va a ser raro por lo que voy a decir o por lo que hice jajaja
+
+Antes que nada perdón por hacerte desesperar, sé que es raro que haga esto pero no sé, estaba pensando y se me ocurrió otra forma más de molestarte, tenía más ideas en juego pero nah.
+Ahora sí vamos con el chisme que te te dije que tenia o bueno el que era para la contraseña jajaja 
+Fíjate que dicen que hoy cumple años una joven muyyy poser, según ella muy truu jajaja. También dicen que esa joven es aquella compañerita que me deja muchas tareas, unas medio raritas, así como tipo no sé, medio curiosas xD
+y sí, esa misma. La que cuando me empezaron a contar de ella parecía algo imponente (digo ya sabes no? jajaja), algo muy respetado si se pudiera decir, alguien muy reservada quiza, alguien tipo… no sé, diferente dejémoslo así. Pero resulta que está igual de mal de la cabeza que el que está escribiendo esto .-.
+En fin, resulta que hoy es su cumpleaños de aquella personita que tiene sus obscuros secretillos que según ella no recuerda pero bueno ¿quien soy yo para juzgar no?. Bueno, ya no sé qué más decir, me siento medio raro haciendo este tipo de cosas pero pues con tal de molestarte un rato lo vale.
+Feliz cumpleaños compañerita, hoy no quisiera molestarte mucho, verdad… bueno sí pero poquito xD, además ya empezamos mal desde el viernes entonces ya ni modo.
+Ahh cierto, casi se me olvida, pon esto, tienes que escucharlo, es una canción muy truu que no recuerdo como la conci pero pues es una que esta con un ritmo conocido JAJAJA espero que le entiendas al ritmo porque si no si serias una posser ehh, nadamás que el video ya está un poco antiguo asi que se va a ver medio rarito (lo agrego al final mejor jejej)
+
+Pero bueno, mi querida señorita comedias, ya vamos a ponernos un poquito serios… solo un poco. ¿Recuerdas cuando intentamos hablar serios? Ahh pues más o menos estoy tratando de hacer esto jajaja.
+Bueno ya… FELIZ CUMPLEAÑOS MAFER. Eres una compañera medio destacable y creo que siguiéndote la corriente es peor jajaja
+no es cierto jajaj yaya me calmare un poco, solo poquito, no encuentro maneras de seguir molestando pero pues espero que te la pases bien hoy y pues feliz cumpleaños otra vez.
+Pero bueno felicidades, un año mas cumplido vamos bien ehhh bueno ya
+Att: De un posser para una posser… 
+que bueno, esta vez te daré el gustito nada más porque es tu cumpleaños va?
+De un poser para una truu :D`;
+
+let i=0;
+const text=document.getElementById("text");
+const btn=document.getElementById("videoBtn");
+
+function escribir(){
+if(i<carta.length){
+text.textContent+=carta.charAt(i);
+i++;
+setTimeout(escribir,10);
+}else{
+text.style.borderRight="none";
+btn.style.display="inline-block";
+resaltar();
+}
+}
+escribir();
+
+function resaltar(){
+let contenido = text.innerHTML;
+
+contenido = contenido.replace("Para la poser, loquita y mi enemiga",
+"<span class='titulo'>Para la poser, loquita y mi enemiga</span>");
+
+contenido = contenido.replace("FELIZ CUMPLEAÑOS MAFER",
+"<span class='cumple'>FELIZ CUMPLEAÑOS MAFER</span>");
+
+contenido = contenido.replace("Att: De un posser para una posser…",
+"<span class='final'>Att: De un posser para una posser…</span>");
+
+text.innerHTML = contenido;
+}
+
+const tallo=document.getElementById("tallo");
+const h1=document.getElementById("h1");
+const h2=document.getElementById("h2");
+const flor=document.getElementById("flor");
+const petalos=document.querySelectorAll(".petalo");
+
+setTimeout(()=>tallo.style.animation="crecer 1s ease forwards",300);
+setTimeout(()=>h1.style.animation="hojaAnim .6s ease forwards",800);
+setTimeout(()=>h2.style.animation="hojaAnim .6s ease forwards",1100);
+
+setTimeout(()=>{
+flor.style.animation="aparecerFlor .6s ease forwards, respirar 3s ease-in-out infinite";
+petalos.forEach((p,i)=>setTimeout(()=>p.style.animation="abrir .4s ease forwards",i*60));
+},1500);
+</script>
+
+</body>
+</html>
